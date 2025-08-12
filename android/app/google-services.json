@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "547641641705",
+    "project_id": "quiz-app-1aa73",
+    "storage_bucket": "quiz-app-1aa73.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:547641641705:android:db6f96f7e6db0f8b593e78",
+        "android_client_info": {
+          "package_name": "com.example.flutter_test2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-aULn_Q07USK3erOqCzJt1AlxuyY5q58"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
